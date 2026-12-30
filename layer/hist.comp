@@ -1,0 +1,27 @@
+#version 450
+layout(local_size_x=8,local_size_y=8) in;
+layout(binding=0) uniform sampler2D frame;
+layout(std430,binding=1) buffer Histogram { uint bins[320]; };
+layout(push_constant) uniform Params { ivec2 size; int linear; float scale; } u;
+shared uint local_bins[320];
+void main() {
+    uint i = gl_LocalInvocationIndex;
+    for (uint j=i; j<320u; j+=64u) local_bins[j] = 0u;
+    barrier();
+    // Two equal inscribed circles. Keep black content, skip the masked corners.
+    vec2 uv = (vec2(gl_GlobalInvocationID.xy) + 0.5) / 64.;
+    vec2 offset = uv - 0.5;
+    if (dot(offset, offset) < 0.225625) {
+        uv.x = (uv.x + float(gl_GlobalInvocationID.z)) * 0.5;
+        vec3 c = texelFetch(frame, ivec2(uv * u.size), 0).rgb;
+        float p = clamp(max(c.r, max(c.g, c.b)), 0., 1.);
+        float code = p;
+        if (u.linear == 0) p = p <= 0.04045 ? p / 12.92 : pow((p+0.055)/1.055, 2.4);
+        else code = p <= .0031308 ? 12.92*p : 1.055*pow(p,1./2.4)-.055;
+        atomicAdd(local_bins[min(63u, uint(p * 64.0))], 1u);
+        atomicAdd(local_bins[64u + min(255u, uint(code * 255. + .5))], 1u);
+    }
+    barrier();
+    for (uint j=i; j<320u; j+=64u)
+        if (local_bins[j] != 0u) atomicAdd(bins[j], local_bins[j]);
+}

@@ -1,0 +1,22 @@
+[Unit]
+Description=FrameOBlack dashboard for Steam Frame
+After=steamvr.service frame-adaptive-contrast-worker.service
+Wants=frame-adaptive-contrast-worker.service
+PartOf=steamvr.service
+StartLimitIntervalSec=180
+StartLimitBurst=8
+
+[Service]
+Type=simple
+ExecStartPre=/usr/bin/sleep 5
+ExecStart=/usr/bin/python3 -I -B %h/.local/share/adaptive-contrast/adaptive-contrast.pyz dashboard
+Restart=on-failure
+RestartSec=8
+KillSignal=SIGINT
+SuccessExitStatus=SIGINT 130
+TimeoutStopSec=8
+NoNewPrivileges=true
+UMask=0077
+
+[Install]
+WantedBy=steamvr.service

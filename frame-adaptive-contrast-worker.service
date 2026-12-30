@@ -1,0 +1,20 @@
+[Unit]
+Description=FrameOBlack backlight and color compensation for Steam Frame
+After=steamvr.service
+PartOf=steamvr.service
+StartLimitIntervalSec=120
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -I -B %h/.local/share/adaptive-contrast/adaptive-contrast.pyz worker
+ExecStopPost=/usr/bin/python3 -I -B %h/.local/share/adaptive-contrast/adaptive-contrast.pyz restore
+Restart=on-failure
+RestartSec=4
+TimeoutStopSec=5
+WatchdogSec=4
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=steamvr.service

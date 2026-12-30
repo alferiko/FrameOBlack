@@ -1,0 +1,17 @@
+/build/
+/out/
+/dist/
+/.deps/
+/releases/
+/.venv/
+__pycache__/
+*.py[cod]
+*.pyz
+*.zip
+*.so
+*.pem
+*.key
+.env*
+.vscode/
+.idea/
+.DS_Store
