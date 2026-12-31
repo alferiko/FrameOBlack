@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 NAME = "FrameOBlack-SteamFrame-arm64.zip"
 FILES = (
     "VERSION", "README.md", "README.en.md", "NOTICE.md", "docs/BUILD.md",
-    "LICENSE_FRAMEFX", "licenses/OpenVR.txt", "assets/Inter.txt",
+    "licenses/FrameFX.txt", "licenses/OpenVR.txt", "assets/Inter.txt",
     "icons/FrameOBlack-01-contrast-80.png", "preview.png", "preview.en.png",
     "install.sh", "uninstall.sh", "frame-adaptive-contrast.service",
     "frame-adaptive-contrast-worker.service", "layer/manifest.json",

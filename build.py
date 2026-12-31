@@ -14,7 +14,8 @@ def build():
         add_ui(archive)
         for f in ("__main__.py", "settings.py", "bridge.py", "worker.py", "curve.py", "backlight.py",
                   "LICENSE_FRAMEFX", "VERSION"):
-            archive.writestr(ZipInfo(f), (ROOT / f).read_bytes(), compress_type=ZIP_DEFLATED)
+            source = "licenses/FrameFX.txt" if f == "LICENSE_FRAMEFX" else f
+            archive.writestr(ZipInfo(f), (ROOT / source).read_bytes(), compress_type=ZIP_DEFLATED)
     print(path, path.stat().st_size)
 
 

@@ -1,13 +1,13 @@
-# <img src="icons/FrameOBlack-01-contrast-80.png" width="36" height="36" alt=""> FrameOBlack
+# <img src="icons/FrameOBlack-01-contrast-80.png" width="36" height="36" alt=""> FrameOBlack — Adaptive Contrast for Steam Frame
 
-[Русский](README.md) · **English** · [Latest release](https://github.com/alferiko/FrameOBlack/releases/latest) · [Build guide](docs/BUILD.md)
+[Русский](README.md) · **English** · [Project website](https://alferiko.github.io/FrameOBlack/) · [Latest release](https://github.com/alferiko/FrameOBlack/releases/latest) · [Build guide](docs/BUILD.md)
 
-**Adaptive backlight for Steam Frame.** FrameOBlack dims both displays in dark scenes for deeper blacks. A shader brightens pixels to preserve detail in shadows and midtones. You can adjust the effect directly in SteamVR.
+**FrameOBlack** is a SteamVR overlay for Valve Steam Frame. If blacks look gray in dark VR scenes, its adaptive backlight control dims both LCD panels while a Vulkan shader brightens shadows and midtones to preserve detail. You can adjust the strength without leaving your game.
 
-**Version 1.0.0** · [Download FrameOBlack for Steam Frame ARM64](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip)
+**Version 1.0.0** · [Download ZIP for SteamOS ARM64](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip) · [SHA-256](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip.sha256)
 
 <p align="center">
-  <img src="preview.en.png" width="720" alt="FrameOBlack dashboard tab in SteamVR with sample readings">
+  <img src="preview.en.png" width="720" alt="FrameOBlack SteamVR overlay showing adaptive contrast strength, LCD backlight level and scene brightness">
 </p>
 
 ## Installation

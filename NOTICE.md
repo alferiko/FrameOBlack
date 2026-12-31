@@ -6,7 +6,7 @@ No separate license has been selected for the original FrameOBlack code. The fol
 
 | Component | Use | Terms |
 | --- | --- | --- |
-| [FrameFX by HresTonoseZ](https://github.com/HresTonoseZ/software-vr-frame-fx/tree/83d50458cc14d7c0b93570bbc7b3e365eddd5b8b) | Vulkan dispatch, in-place image processing and submission hooks | [MIT](LICENSE_FRAMEFX) |
+| [FrameFX by HresTonoseZ](https://github.com/HresTonoseZ/software-vr-frame-fx/tree/83d50458cc14d7c0b93570bbc7b3e365eddd5b8b) | Vulkan dispatch, in-place image processing and submission hooks | [MIT](licenses/FrameFX.txt) |
 | [Valve OpenVR 2.15.6](https://github.com/ValveSoftware/openvr/tree/0924064316de3effbcd1acf1e309182a2deb1c05) | Dashboard interfaces and bindings | [OpenVR terms](licenses/OpenVR.txt) |
 | [Inter 3.019 by the Inter Project Authors](https://github.com/rsms/inter) | Medium and SemiBold build fonts and rasterized interface | [SIL Open Font License 1.1](assets/Inter.txt) |
 

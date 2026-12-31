@@ -1,6 +1,6 @@
 // FrameOBlack (Steam Frame). Vulkan dispatch, in-place pass, submit
 // tracking and present fallback derived from FrameFX by HresTonoseZ.
-// MIT license, see ../LICENSE_FRAMEFX, upstream revision 83d50458cc14d7c0.
+// MIT license, see ../licenses/FrameFX.txt, upstream revision 83d50458cc14d7c0.
 // Only two histograms cross to the controller. No frame readback.
 #include <cstdint>
 #include <cstdio>

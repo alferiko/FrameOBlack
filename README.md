@@ -1,13 +1,15 @@
-# <img src="icons/FrameOBlack-01-contrast-80.png" width="36" height="36" alt=""> FrameOBlack
+# <img src="icons/FrameOBlack-01-contrast-80.png" width="36" height="36" alt=""> FrameOBlack — адаптивный контраст для Steam Frame
 
-**Русский** · [English](README.en.md) · [Последний выпуск](https://github.com/alferiko/FrameOBlack/releases/latest) · [Сборка](docs/BUILD.md)
+**Русский** · [English](README.en.md) · [Сайт модуля](https://alferiko.github.io/FrameOBlack/ru/) · [Последний выпуск](https://github.com/alferiko/FrameOBlack/releases/latest) · [Сборка](docs/BUILD.md)
 
-**Адаптивная подсветка для Steam Frame.** В тёмных сценах FrameOBlack снижает подсветку обоих дисплеев, чтобы чёрный выглядел глубже. Одновременно шейдер повышает яркость пикселей, чтобы сохранить детали в тенях и полутонах. Силу эффекта можно менять прямо в SteamVR.
+**FrameOBlack** — модуль SteamVR для гарнитуры Valve Steam Frame. Если в тёмных сценах чёрный выглядит серым, модуль автоматически приглушает подсветку обоих LCD-дисплеев. Шейдер Vulkan осветляет тени и полутона, чтобы сохранить детали. Силу эффекта можно менять во время игры.
 
-**Версия 1.0.0** · [Скачать FrameOBlack для Steam Frame ARM64](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip)
+[Adaptive contrast for Steam Frame](https://alferiko.github.io/FrameOBlack/) · Adjust the LCD backlight in dark VR scenes from the SteamVR overlay. [English installation guide](README.en.md#installation)
+
+**Версия 1.0.0** · [Скачать ZIP для SteamOS ARM64](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip) · [SHA-256](https://github.com/alferiko/FrameOBlack/releases/latest/download/FrameOBlack-SteamFrame-arm64.zip.sha256)
 
 <p align="center">
-  <img src="preview.png" width="720" alt="Вкладка FrameOBlack в SteamVR с примером показаний">
+  <img src="preview.png" width="720" alt="Вкладка FrameOBlack в SteamVR с регулировкой контраста, уровнем подсветки и яркостью сцены">
 </p>
 
 ## Установка
