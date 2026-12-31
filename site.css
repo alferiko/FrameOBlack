@@ -1,0 +1,132 @@
+@font-face {
+  font-family: Inter;
+  src: url("assets/Inter-SemiBold.ttf") format("truetype");
+  font-display: swap;
+  font-weight: 600;
+}
+:root {
+  color-scheme: dark;
+  --bg: #10151c;
+  --line: #2b3542;
+  --subtle: #a4b3c5;
+  --blue: #66c0f4;
+  --text: #c4cfdb;
+  font: 17px/1.6 "Segoe UI", system-ui, sans-serif;
+  color: #f7fbff;
+  background: var(--bg);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, ol, p { margin: 0 }
+body { background: radial-gradient(ellipse 52% 460px at 76% 327px,#112940,transparent) }
+a { color: inherit; text-decoration: none }
+a:hover, summary:hover { color: var(--blue) }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px }
+svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.wrap { width: min(1190px,90%); margin-inline: auto }
+header, footer, nav, nav a, .brand, .langs, .actions, .actions a, .platform, .heading, .heading a, .command, summary {
+  display: flex;
+  align-items: center;
+}
+header, nav, h1, h2, h3, summary, .eyebrow, .actions, .heading, .platform, footer {
+  font: 600 16px/1.3 Inter, "Segoe UI", sans-serif;
+}
+header, .heading, .command, summary { justify-content: space-between }
+header { height: 94px; border-bottom: 1px solid var(--line) }
+.brand { font-size: 24px; letter-spacing: -.7px; gap: 12px }
+nav, footer { gap: 32px; color: var(--text) }
+nav a, .heading a { gap: 7px; min-height: 44px }
+nav svg, .heading svg { width: 16px }
+.langs { padding-left: 22px; gap: 2px; position: relative; font-size: 15px }
+.langs::before { content: ""; height: 22px; width: 1px; background: #394351; position: absolute; left: 0 }
+.langs a { min-width: 43px; justify-content: center; border-bottom: 2px solid transparent; padding-top: 2px }
+.langs [aria-current] { color: var(--blue); border-color: #1a9fff }
+.hero { display: grid; grid-template-columns: 46% 50%; gap: 4%; align-items: center; padding: clamp(56px,6.6vw,90px) 0 }
+.eyebrow { font-size: 14px; letter-spacing: .14em; color: var(--blue); text-transform: uppercase; margin-bottom: 20px }
+.eyebrow::before { content: ""; display: inline-block; width: 9px; height: 9px; margin: 0 11px 1px 0; border-radius: 1px; background: #1a9fff }
+h1 { font-size: clamp(42px,4.4vw,60px); line-height: 1.1; letter-spacing: -.047em }
+:lang(ru) h1 { font-size: clamp(37px,3.8vw,52px) }
+h1 span { color: var(--blue) }
+.summary { max-width: 480px; color: var(--text); margin-top: 23px; font-size: 18px }
+.actions { gap: 27px; margin: 32px 0 17px; flex-wrap: wrap }
+.actions a { gap: 9px; min-height: 54px }
+.download { background: #176bc4; padding: 14px 23px; border-radius: 6px; color: white; font-size: 17px }
+.download:hover { color: white; background: #1b7fde }
+.download svg { width: 22px; height: 22px }
+.how { color: var(--text) }
+.how svg { color: var(--blue) }
+.platform { gap: 14px; font-size: 13px; color: var(--subtle) }
+.platform a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #596c7f }
+.platform span { border-inline: 1px solid #405065; padding: 0 14px }
+.screen { border-radius: 12px; box-shadow: 0 24px 60px #0005, 0 0 0 1px #425265; display: block }
+.screen:hover { box-shadow: 0 24px 60px #0005, 0 0 0 1px var(--blue) }
+.screen img { display: block; width: 100%; height: auto; border-radius: inherit }
+#install, .faq { border-top: 1px solid var(--line); padding-block: 51px 64px }
+h2 { font-size: 32px; letter-spacing: -.035em }
+.heading a { color: var(--blue); font-size: 15px }
+ol { display: grid; grid-template-columns: repeat(3,1fr); list-style: none; padding: 0; margin-top: 32px; gap: 6%; counter-reset: stage }
+li { counter-increment: stage }
+h3 { font-size: 20px; letter-spacing: -.02em }
+h3::before { content: counter(stage, decimal-leading-zero); margin-right: 13px; color: var(--blue); font-size: 16px }
+li p, details p { margin-top: 12px; color: var(--text); font-size: 16px }
+.command { padding-left: 15px; background: #202a35; border-radius: 5px; color: #d6edff; margin-top: 16px; min-height: 44px }
+code { user-select: all; font-size: 16px }
+button { padding: 0; min-width: 44px; height: 44px; background: transparent; color: var(--blue); border: 0; cursor: pointer; font-size: 17px }
+button:hover { color: #fff }
+button svg { vertical-align: middle }
+.faq { display: grid; grid-template-columns: 36% 1fr; gap: 3% }
+details { padding: 20px 0 }
+details:first-child { padding-top: 0 }
+details + details { border-top: 1px solid var(--line) }
+summary { line-height: 1.5; cursor: pointer; font-size: 18px; list-style: none; gap: 15px }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; color: var(--blue); font-size: 23px }
+details[open] summary::after { content: "−" }
+details p { max-width: 64ch; margin-right: 20px }
+footer { border-top: 1px solid var(--line); font-size: 14px; padding-block: 30px 40px; flex-wrap: wrap; color: var(--subtle) }
+footer a:first-child { margin-right: auto; color: var(--blue) }
+@media (max-width: 1020px) {
+  .hero { grid-template-columns: 47% 49% }
+  h1 { font-size: 4.5vw }
+  :lang(ru) h1 { font-size: 3.8vw }
+  .summary { font-size: 16px }
+  .actions { gap: 15px; font-size: 14px }
+  .download { padding: 12px 15px; font-size: 15px }
+  ol { gap: 4% }
+}
+@media (max-width: 820px) {
+  body { background: radial-gradient(ellipse 90% 430px at 50% 620px,#112940,transparent) }
+  .wrap { max-width: 630px }
+  header { height: 78px }
+  .brand { font-size: 21px; gap: 9px }
+  .brand img { width: 30px; height: 30px }
+  nav { gap: 12px; font-size: 14px }
+  .langs { padding-left: 7px; font-size: 14px }
+  .guide { display: none }
+  .hero, .faq, ol { grid-template-columns: auto; gap: 32px }
+  .hero { padding: 45px 0 }
+  h1 { font-size: clamp(34px,8.6vw,53px) }
+  :lang(ru) h1 { font-size: clamp(27px,7.3vw,49px) }
+  .eyebrow { margin-bottom: 14px; font-size: 12px }
+  .summary { margin-top: 17px; max-width: 56ch }
+  .actions { margin: 24px 0 14px; gap: 12px 20px }
+  .actions a { min-height: 48px; gap: 7px }
+  #install, .faq { padding: 36px 0 }
+  .heading { flex-wrap: wrap; gap: 6px 12px }
+  h2 { font-size: 27px }
+  ol { margin-top: 20px; gap: 26px }
+  li p { margin-top: 7px }
+  .faq { gap: 20px }
+  footer { gap: 16px 22px; padding: 26px 0 }
+  footer a:first-child { width: 100% }
+}
+@media (max-width: 480px) {
+  nav > a { display: none }
+  .langs { padding: 0 }
+  .langs::before { display: none }
+  .platform { font-size: 12px; gap: 11px }
+  .platform span { padding: 0 10px }
+  .actions { gap: 5px 16px }
+  .actions a { font-size: 14px }
+  .download { padding-inline: 13px }
+  footer { font-size: 13px }
+}

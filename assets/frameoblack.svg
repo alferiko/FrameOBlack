@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1254" height="1254" viewBox="0 0 1254 1254">
+<title>FrameOBlack · Контраст</title>
+<defs>
+<linearGradient id="navy" x1="0" y1="0" x2="0.8" y2="1">
+ <stop stop-color="#0E203C"/><stop offset="0.62" stop-color="#07142C"/><stop offset="1" stop-color="#051026"/>
+</linearGradient></defs>
+<rect x="32" y="42" width="1190" height="1180" rx="236" fill="url(#navy)"/>
+<path fill="#fff" d="M207 403 374 235H1068L967 433H405V532H824L735 703H405V915L329 1066H207Z"/>
+<g transform="translate(860 883)" fill="#4DB8FF"><path fill-rule="evenodd" d="M0 -191a191 191 0 1 1 0 382a191 191 0 1 1 0 -382Z
+ M0 -139A139 139 0 0 1 0 139Z"/></g>
+</svg>
